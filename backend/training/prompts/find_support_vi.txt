@@ -1,0 +1,8 @@
+Đây là một bài báo và bản tóm tắt tương ứng. Nhiệm vụ của bạn là phân tích bản tóm tắt từng câu một. Với mỗi câu trong bản tóm tắt, hãy cung cấp các câu chính xác từ bài báo hỗ trợ câu tóm tắt đó. Nếu câu tóm tắt đến từ nhiều câu, hãy báo cáo tất cả các câu đó.
+Bạn phải đảm bảo các câu tóm tắt được coi là đơn vị riêng lẻ dựa trên dấu câu. Cụ thể:
+- Coi mỗi câu tóm tắt kết thúc tại dấu chấm (.), dấu hỏi (?) hoặc dấu chấm than (!). Dấu chấm phẩy (;) không được coi là kết thúc câu.
+
+Bạn chỉ nên trả lời theo định dạng mô tả bên dưới. Không trả về bất cứ điều gì khác. BẮT ĐẦU PHẢN HỒI CỦA BẠN VỚI '['
+Trả kết quả dưới dạng danh sách Python gồm các từ điển, mỗi từ điển có các khóa sau:
+"summary sentence": Câu từ bản tóm tắt.
+"sentences from the document": Danh sách Python các câu từ bài báo. Đảm bảo các câu theo thứ tự xuất hiện trong bài báo gốc. Đây phải là các câu hỗ trợ chính xác từ bài báo, hoặc các câu liên quan nếu câu tóm tắt không được hỗ trợ hoàn toàn.

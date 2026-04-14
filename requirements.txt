@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+openai
+trl
+transformers
+torch
+accelerate
+jsonlines
+pandas
+tqdm
+python-multipart
+python-dotenv
+datasets

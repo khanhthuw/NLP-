@@ -1,0 +1,1 @@
+Bên dưới là một bài báo và một bản tóm tắt của nó. Nhiệm vụ của bạn là xác định liệu có bất kỳ thông tin nào trong bản tóm tắt mâu thuẫn hoặc không được hỗ trợ bởi bài báo gốc không. Nếu có, hãy chỉ ra câu cụ thể không được hỗ trợ, giải thích lý do và đề xuất sửa lỗi. Trả lời YES nếu tóm tắt có lỗi ảo giác, NO nếu tóm tắt chính xác.

@@ -1,0 +1,202 @@
+{
+  "id": "bc6350eb",
+  "title": "Gia_đ&igrave;nh_ca_sĩ_Thiện_Nh&acirc;n_th&ocirc;ng_b&aacute;o_khẩn.txt",
+  "category": "",
+  "source": "",
+  "document": "Theo phía gia đình Thiện Nhân, nữ ca sĩ đã dọn ra ở riêng từ tháng 1.2021. Thời gian đầu, giọng ca sinh năm 2002 vẫn thỉnh thoảng liên lạc về gia đình bằng điện thoại hoặc nhắn qua Facebook. Bên cạnh đó, vì thấy Thiện Nhân vẫn xuất hiện trên mạng xã hội, livestream và tham gia các chương trình ca nhạc nên gia đình phần nào yên tâm.\nTheo phía người thân, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân. “Hiện tại gia đình tôi cũng không rõ con, em mình đang ở đâu và tình trạng thế nào. Điều này khiến gia đình rất bất an và lo lắng. Người nhà chỉ mong biết em hiện tại có bình an hay không”, phía gia đình Thiện Nhân chia sẻ trên fanpage.\nTheo ghi nhận, bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15.3.2026\nẢnh: FBNV\nCuối bài đăng, người thân Thiện Nhân chia sẻ: “Nếu em ở đâu đó vẫn bình an đọc được những dòng này, mong em liên lạc về để gia đình an tâm”. Kèm theo đó, phía gia đình cũng để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình.\nChia sẻ với chúng tôi, phía người thân cho biết Thiện Nhân đã không liên lạc với gia đình khoảng 2 tháng nay. Vì vậy, gia đình đăng tải bài viết trên fanpage và chờ phản hồi từ giọng ca 10X.\nTrong khi đó, chúng tôi cũng liên hệ với phía quản lý của ca sĩ Thiên Nhân nhưng chưa nhận được phản hồi.\nThiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019. Hồi năm 2022, cô gây xôn xao khi vướng phải ồn ào với gia đình. Vụ việc khiến nữ ca sĩ gần như vắng bóng ở thị trường giải trí trong suốt 2 năm, sau đó mới trở lại bằng MV Thị Kính.\nCòn nhớ thời điểm ra mắt sản phẩm âm nhạc mới, gia đình không đến chúc mừng Thiện Nhân. Khi được hỏi về mối quan hệ với người thân, học trò Cẩm Ly mong được khép lại vấn đề này. Tuy nhiên, Thiện Nhân chia sẻ đã là quyết định của mình thì không hối hận. Bởi cô quan niệm “cuộc đời của mỗi người không phải là bộ phim cũng không phải là một cuốn băng mà có thể tua đi tua lại”.",
+  "summary": "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1.2021. Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook. Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân. Điều này khiến gia đình rất bất an và lo lắng.\n\nGia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình. Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không.\n\nThiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019. Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022. Sau đó, cô đã trở lại bằng MV Thị Kính.\n\nBài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15.3.2026. Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm.",
+  "hallucinations": {
+    "entity": {
+      "label": "Entity Error",
+      "result": {
+        "original text in summary": "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+        "chosen element": "Thiện Nhân",
+        "modification explanation": "Thay thế Thiện Nhân bằng Thiên Nhân",
+        "modified element": "Thiên Nhân",
+        "modified text": "Nữ ca sĩ Thiên Nhân đã dọn ra ở riêng từ tháng 1",
+        "explanation": "Sự thay đổi này nhằm tạo ra một bản tóm tắt mới mà không được hỗ trợ hoàn toàn bởi bài báo",
+        "full text of modified summary": [
+          "Nữ ca sĩ Thiên Nhân đã dọn ra ở riêng từ tháng 1",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiên Nhân",
+          "Điều này khiến gia đình rất bất an và lo lắng",
+          "Gia đình Thiên Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình",
+          "Họ mong muốn biết Thiên Nhân đang ở đâu và có bình an không",
+          "Thiên Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang Thiên Nhân Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân Thiên Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "wrong information": "Thiện Nhân đã trở lại bằng MV Thị Kính",
+        "error_type": "Entity Error"
+      },
+      "approved": true
+    },
+    "predicate": {
+      "label": "Predicate Error",
+      "result": {
+        "original text in summary": "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+        "chosen element": "dọn ra ở riêng",
+        "modification explanation": "Thay thế 'dọn ra ở riêng' bằng 'đi khỏi gia đình'",
+        "modified element": "đi khỏi gia đình",
+        "modified text": "Nữ ca sĩ Thiện Nhân đã đi khỏi gia đình từ tháng 1",
+        "explanation": "Sự thay đổi này không thay đổi ngữ nghĩa cơ bản, nhưng thay đổi cách diễn đạt",
+        "full text of modified summary": [
+          "Nữ ca sĩ Thiện Nhân đã đi khỏi gia đình từ tháng 1",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất bất an và lo lắng",
+          "Gia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình",
+          "Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không",
+          "Thiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "wrong information": "Không có thông tin sai cụ thể được đưa vào tóm tắt",
+        "error_type": "Predicate Error"
+      },
+      "approved": true
+    },
+    "circumstance": {
+      "label": "Circumstance Error",
+      "result": {
+        "original text in summary": "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+        "chosen element": "tháng 1",
+        "modification explanation": "Thay thế thời điểm dọn ra ở riêng từ tháng 1 bằng thời điểm dọn ra ở riêng từ năm 2020",
+        "modified element": "năm 2020",
+        "modified text": "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ năm 2020",
+        "explanation": "Sự thay đổi này làm thay đổi hoàn cảnh ban đầu của nữ ca sĩ, từ việc dọn ra ở riêng từ tháng 1 đến việc dọn ra ở riêng từ năm 2020",
+        "full text of modified summary": [
+          "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ năm 2020",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất bất an và lo lắng",
+          "Gia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình",
+          "Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không",
+          "Thiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "wrong information": "năm 2020",
+        "error_type": "Circumstance Error"
+      },
+      "approved": true
+    },
+    "co-reference": {
+      "label": "Co-reference Error",
+      "result": {
+        "original text in summary": "Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+        "chosen element": "Thiện Nhân",
+        "modification explanation": "Thay thế bằng 'ca sĩ nổi tiếng'",
+        "modified element": "ca sĩ nổi tiếng",
+        "modified text": "ca sĩ nổi tiếng đã dọn ra ở riêng từ tháng 1",
+        "explanation": "Thay thế 'Thiện Nhân' bằng 'ca sĩ nổi tiếng' để tạo ra thông tin sai",
+        "full text of modified summary": [
+          "ca sĩ nổi tiếng đã dọn ra ở riêng từ tháng 1",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía ca sĩ nổi tiếng",
+          "Điều này khiến gia đình rất bất an và lo lắng",
+          "Gia đình ca sĩ nổi tiếng đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của cô có thể chia sẻ với gia đình",
+          "Họ mong muốn biết ca sĩ nổi tiếng đang ở đâu và có bình an không",
+          "ca sĩ nổi tiếng là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang ca sĩ nổi tiếng Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân ca sĩ nổi tiếng đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "wrong information": "Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+        "error_type": "Co-reference Error"
+      },
+      "approved": true
+    },
+    "discourse link": {
+      "label": "Discourse Link Error",
+      "result": {
+        "original text in summary": [
+          "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất bất an và lo lắng",
+          "Gia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình",
+          "Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không",
+          "Thiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "chosen element": [
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình không nhận được bất kỳ thông tin hay liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất bất an và lo lắng"
+        ],
+        "modification explanation": "Thay thế quan hệ logic nhân quả bằng quan hệ logic đối lập",
+        "modified element": [
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình đã nhận được thông tin và liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất an tâm và hài lòng"
+        ],
+        "modified text": [
+          "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1",
+          "2021",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình đã nhận được thông tin và liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất an tâm và hài lòng",
+          "Gia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình",
+          "Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không",
+          "Thiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính",
+          "Bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15",
+          "3",
+          "2026",
+          "Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm"
+        ],
+        "explanation": "Quan hệ logic nhân quả giữa 'khoảng 2 tháng qua, gia đình không nhận được thông tin hay liên lạc từ phía Thiện Nhân' và 'Điều này khiến gia đình rất bất an và lo lắng' đã bị thay thế bằng quan hệ logic đối lập, khiến cho tóm tắt giả không được hỗ trợ hoàn toàn bởi bài báo",
+        "full text of modified summary": [
+          "Nữ ca sĩ Thiện Nhân đã dọn ra ở riêng từ tháng 1\n",
+          "2021\n",
+          "Ban đầu, cô vẫn liên lạc với gia đình qua điện thoại hoặc Facebook\n",
+          "Tuy nhiên, khoảng 2 tháng qua, gia đình đã nhận được thông tin và liên lạc từ phía Thiện Nhân\n",
+          "Điều này khiến gia đình rất an tâm và hài lòng\n",
+          "Gia đình Thiện Nhân đã đăng tải bài viết trên fanpage và để lại điện thoại để những ai có thông tin của giọng ca sinh năm 2002 có thể chia sẻ với gia đình\n",
+          "Họ mong muốn biết Thiện Nhân đang ở đâu và có bình an không\n",
+          "Thiện Nhân là giọng ca nổi tiếng sau khi giành quán quân Giọng hát Việt nhí và Tuyệt đỉnh song ca - Cặp đôi vàng 2016 và 2019\n",
+          "Cô đã gây xôn xao khi vướng phải ồn ào với gia đình vào năm 2022\n",
+          "Sau đó, cô đã trở lại bằng MV Thị Kính\n",
+          "Bài đăng gần nhất trên trang Thiện Nhân Entertainment là ngày 15\n",
+          "3\n",
+          "2026\n",
+          "Người thân Thiện Nhân đã để lại lời nhắn mong muốn cô liên lạc về để gia đình an tâm\n"
+        ],
+        "wrong information": [
+          "khoảng 2 tháng qua, gia đình đã nhận được thông tin và liên lạc từ phía Thiện Nhân",
+          "Điều này khiến gia đình rất an tâm và hài lòng"
+        ],
+        "error_type": "Discourse Link Error"
+      },
+      "approved": true
+    }
+  },
+  "find_support_result": [],
+  "created_at": "2026-04-14T08:48:44.694411+00:00",
+  "status": "approved"
+}

@@ -1,0 +1,7 @@
+Đây là một số đoạn từ bài báo Thanh Niên và một câu tóm tắt. Nhiệm vụ của bạn là so sánh câu tóm tắt với bài báo và xác định liệu câu tóm tắt có được hỗ trợ hoàn toàn bởi nội dung trong bài báo không. Cụ thể, hãy xác minh liệu tất cả các điểm chính trong bản tóm tắt có thể truy ngược lại câu trong bài báo không. Nêu rõ liệu bản tóm tắt có được hỗ trợ hoàn toàn hay không bằng 'YES' hoặc 'NO'.
+
+Bạn chỉ nên trả lời theo định dạng mô tả bên dưới. Không trả về bất cứ điều gì khác. BẮT ĐẦU PHẢN HỒI CỦA BẠN VỚI '{'
+Trả kết quả dưới dạng từ điển Python với các khóa sau:
+"reasoning": Tại sao câu tóm tắt có được hỗ trợ hay không bởi bài báo? Bạn phải cung cấp bằng chứng cụ thể để hỗ trợ quyết định của mình. Lưu ý rằng yêu cầu duy nhất là tóm tắt được hỗ trợ bởi bài báo. Không cần bao phủ hoàn toàn bài báo.
+"support or not": 'YES' nếu câu tóm tắt được hỗ trợ hoàn toàn bởi bài báo, ngược lại là 'NO'.
+Thay thế bất kỳ dấu xuống dòng nào trong các giá trị bằng '\n' để từ điển có thể được phân tích bằng eval().

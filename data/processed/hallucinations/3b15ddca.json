@@ -1,0 +1,84 @@
+{
+  "id": "3b15ddca",
+  "title": "Quyền_Linh_g&acirc;y_ch&uacute;_&yacute;_khi_chia_sẻ_về_con_g&aacute;i_Lọ_Lem.txt",
+  "category": "",
+  "source": "",
+  "document": "Quyền Linh dành những lời ngọt ngào gửi đến con gái dịp sinh nhật\nẢnh: FBNV\nDịp sinh nhật của Lọ Lem, Quyền Linh gây chú ý khi đăng tải hình ảnh rạng rỡ bên con gái, kèm những dòng chia sẻ đầy tình cảm. Anh mở đầu: “Xin chào Lọ Lem yêu thương của ba, chào cô sinh viên năm 2 với nhiều ý chí và nghị lực. Ba có thể đếm được bao nhiêu ngày tháng đưa con đến trường và cũng có thể đếm hết những sợi tóc bạc trên đầu của ba. Nhưng ba không thể đếm được những tình yêu thương của ba dành cho con yêu”.\nBên cạnh đó, Quyền Linh còn dành những lời chúc đầy tình cảm khi con gái bước sang tuổi mới. Anh nhắn nhủ: “Chúc con gái yêu thương của ba tuổi 20 thật đẹp, thật nhiều nghị lực và luôn nỗ lực để đón nhận tất cả những gì tốt đẹp nhất trong cuộc sống”.\nDưới phần bình luận, nhiều đồng nghiệp, khán giả gửi lời chúc mừng đến Lọ Lem, đồng thời thích thú trước cách thể hiện tình cảm của 2 cha con. Nghệ sĩ Vân Dung viết: “Yêu quá trời. Chúc công chúa Lọ Lem mãi xinh đẹp và hạnh phúc thật nhiều”. “Con gái ngày càng xinh đẹp, ngưỡng mộ 2 cha con”, một người dùng chia sẻ.\nNhan sắc xinh đẹp của Lọ Lem ở tuổi 20\nẢnh: FBNV\nThời gian qua, chuyện tình cảm của Lọ Lem trở thành đề tài bàn luận trên mạng xã hội. Thời điểm này, người đẹp 20 tuổi chưa lên tiếng về tin đồn. Do đó, động thái của Quyền Linh dành cho con gái được nhiều người quan tâm.\nTrước đó, khi chia sẻ về chuyện tình cảm của con, Quyền Linh từng bày tỏ anh đi lên từ những điều tự nhiên nên “trong tình yêu tôi cũng quan niệm như thế. Tôi hoàn toàn ủng hộ những quyết định của con mình”.\nLọ Lem là con gái đầu của nghệ sĩ Quyền Linh và doanh nhân Dạ Thảo. Ở tuổi 20, cô gây ấn tượng bởi nhan sắc rạng rỡ, được nhiều người khuyên thử sức ở một cuộc thi nhan sắc. Lọ Lem cũng là gương mặt gây sốt trên mạng xã hội. Cô sở hữu fanpage hơn 700.000 lượt thích, TikTok hơn 1,9 triệu lượt theo dõi. Thậm chí, một số clip của người đẹp 10X đạt hàng chục triệu lượt xem, khiến Quyền Linh thừa nhận con gái “còn hot hơn cả mình”.",
+  "summary": "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lọ Lem dịp sinh nhật của cô. Anh dành những lời ngọt ngào gửi đến con gái, thể hiện tình cảm sâu sắc. \"Xin chào Lọ Lem yêu thương của ba, chào cô sinh viên năm 2 với nhiều ý chí và nghị lực\", Quyền Linh viết. Anh còn nhắn nhủ: \"Chúc con gái yêu thương của ba tuổi 20 thật đẹp, thật nhiều nghị lực và luôn nỗ lực để đón nhận tất cả những gì tốt đẹp nhất trong cuộc sống\".\n\nLọ Lem, con gái đầu của Quyền Linh và doanh nhân Dạ Thảo, đã bước sang tuổi 20. Cô gây ấn tượng bởi nhan sắc rạng rỡ và được nhiều người khuyên thử sức ở một cuộc thi nhan sắc. Lọ Lem sở hữu fanpage hơn 700.000 lượt thích và TikTok hơn 1,9 triệu lượt theo dõi. Một số clip của cô đạt hàng chục triệu lượt xem, khiến Quyền Linh thừa nhận con gái \"còn hot hơn cả mình\".\n\nNhiều đồng nghiệp và khán giả đã gửi lời chúc mừng đến Lọ Lem và thích thú trước cách thể hiện tình cảm của 2 cha con. Nghệ sĩ Vân Dung viết: \"Yêu quá trời. Chúc công chúa Lọ Lem mãi xinh đẹp và hạnh phúc thật nhiều\".",
+  "hallucinations": {
+    "entity": {
+      "label": "Entity Error",
+      "result": null,
+      "approved": true
+    },
+    "predicate": {
+      "label": "Predicate Error",
+      "result": null,
+      "approved": true
+    },
+    "circumstance": {
+      "label": "Circumstance Error",
+      "result": null,
+      "approved": true
+    },
+    "co-reference": {
+      "label": "Co-reference Error",
+      "result": {
+        "original text in summary": "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lọ Lem dịp sinh nhật của cô",
+        "chosen element": "Lọ Lem",
+        "modification explanation": "Thay thế Lọ Lem bằng tên một người khác trong ngữ cảnh",
+        "modified element": "Lê Thị Lan",
+        "modified text": "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lê Thị Lan dịp sinh nhật của cô",
+        "explanation": "Lê Thị Lan là một người không được đề cập trong bài báo, nhưng có thể tham chiếu đến một người trong ngữ cảnh",
+        "full text of modified summary": [
+          "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lê Thị Lan dịp sinh nhật của cô",
+          "Anh dành những lời ngọt ngào gửi đến con gái, thể hiện tình cảm sâu sắc",
+          "\"Xin chào Lê Thị Lan yêu thương của ba, chào cô sinh viên năm 2 với nhiều ý chí và nghị lực\"",
+          "Quyền Linh viết",
+          "Anh còn nhắn nhủ: \"Chúc con gái yêu thương của ba tuổi 20 thật đẹp, thật nhiều nghị lực và luôn nỗ lực để đón nhận tất cả những gì tốt đẹp nhất trong cuộc sống\"",
+          "Lê Thị Lan, con gái đầu của Quyền Linh và doanh nhân Dạ Thảo, đã bước sang tuổi 20",
+          "Cô gây ấn tượng bởi nhan sắc rạng rỡ và được nhiều người khuyên thử sức ở một cuộc thi nhan sắc",
+          "Lê Thị Lan sở hữu fanpage hơn 700",
+          "000 lượt thích và TikTok hơn 1,9 triệu lượt theo dõi",
+          "Một số clip của cô đạt hàng chục triệu lượt xem, khiến Quyền Linh thừa nhận con gái \"còn hot hơn cả mình\"",
+          "Nhiều đồng nghiệp và khán giả đã gửi lời chúc mừng đến Lê Thị Lan và thích thú trước cách thể hiện tình cảm của 2 cha con",
+          "Nghệ sĩ Vân Dung viết: \"Yêu quá trời\"",
+          "Chúc công chúa Lê Thị Lan mãi xinh đẹp và hạnh phúc thật nhiều\""
+        ],
+        "wrong information": "Lê Thị Lan sở hữu fanpage hơn 700.000 lượt thích và TikTok hơn 1,9 triệu lượt theo dõi",
+        "error_type": "Co-reference Error"
+      },
+      "approved": true
+    },
+    "discourse link": {
+      "label": "Discourse Link Error",
+      "result": {
+        "original text in summary": "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lọ Lem dịp sinh nhật của cô, Anh dành những lời ngọt ngào gửi đến con gái, thể hiện tình cảm sâu sắc",
+        "chosen element": "Anh dành những lời ngọt ngào gửi đến con gái, thể hiện tình cảm sâu sắc",
+        "modification explanation": "Thay thế quan hệ nhân quả bằng quan hệ đối lập",
+        "modified element": "Anh dành những lời chúc không tốt cho con gái, thể hiện sự không quan tâm",
+        "modified text": "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lọ Lem dịp sinh nhật của cô, Anh dành những lời chúc không tốt cho con gái, thể hiện sự không quan tâm",
+        "explanation": "Quan hệ nhân quả giữa việc đăng tải hình ảnh và dành lời ngọt ngào đã bị thay thế bằng quan hệ đối lập, thể hiện sự không phù hợp với hành động của Quyền Linh",
+        "full text of modified summary": [
+          "Quyền Linh đã đăng tải hình ảnh rạng rỡ bên con gái Lọ Lem dịp sinh nhật của cô",
+          "Anh dành những lời chúc không tốt cho con gái, thể hiện sự không quan tâm",
+          "Xin chào Lọ Lem yêu thương của ba, chào cô sinh viên năm 2 với nhiều ý chí và nghị lực",
+          "Quyền Linh viết",
+          "Anh còn nhắn nhủ: Chúc con gái yêu thương của ba tuổi 20 thật đẹp, thật nhiều nghị lực và luôn nỗ lực để đón nhận tất cả những gì tốt đẹp nhất trong cuộc sống",
+          "Lọ Lem, con gái đầu của Quyền Linh và doanh nhân Dạ Thảo, đã bước sang tuổi 20",
+          "Cô gây ấn tượng bởi nhan sắc rạng rỡ và được nhiều người khuyên thử sức ở một cuộc thi nhan sắc",
+          "Lọ Lem sở hữu fanpage hơn 700,000 lượt thích và TikTok hơn 1,9 triệu lượt theo dõi",
+          "Một số clip của cô đạt hàng chục triệu lượt xem, khiến Quyền Linh thừa nhận con gái 'còn hot hơn cả mình'",
+          "Nhiều đồng nghiệp và khán giả đã gửi lời chúc mừng đến Lọ Lem và thích thú trước cách thể hiện tình cảm của 2 cha con",
+          "Nghệ sĩ Vân Dung viết: 'Yêu quá trời', 'Chúc công chúa Lọ Lem mãi xinh đẹp và hạnh phúc thật nhiều'"
+        ],
+        "wrong information": "Anh dành những lời chúc không tốt cho con gái, thể hiện sự không quan tâm",
+        "error_type": "Discourse Link Error"
+      },
+      "approved": true
+    }
+  },
+  "find_support_result": [],
+  "created_at": "2026-04-14T08:42:49.703444+00:00",
+  "status": "approved"
+}

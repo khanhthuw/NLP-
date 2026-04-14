@@ -1,0 +1,10 @@
+Tôi sẽ cung cấp cho bạn một bài báo tiếng Việt. Nhiệm vụ của bạn là viết một bản tóm tắt ngắn gọn cho bài báo này theo các yêu cầu sau:
+1. Độ dài tóm tắt từ 80 đến {max_words} từ.
+2. Mỗi câu trong bản tóm tắt phải được hỗ trợ trực tiếp bởi nội dung bài báo.
+3. Đối với mỗi sự kiện, hãy giữ lại các thực thể quan trọng như tên người, địa điểm và thời gian, đặc biệt là các thực thể xuất hiện song song.
+4. Khi đơn giản hóa, hãy đảm bảo mỗi sự kiện hoặc ý tưởng phức tạp vẫn trung thực với nghĩa gốc. Tránh đơn giản hóa quá mức dẫn đến mâu thuẫn với bài báo gốc.
+
+Bài báo:
+{document}
+
+Hãy xuất trực tiếp bản tóm tắt mà không cần thêm bất kỳ lời giải thích nào.

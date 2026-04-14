@@ -1,0 +1,16 @@
+Đây là một bài báo và bản tóm tắt (bản tóm tắt được đưa ra dưới dạng danh sách Python, mỗi phần tử là một chuỗi câu). Hãy tạo một bản tóm tắt giả dựa trên bản tóm tắt gốc theo các bước sau:
+{instruction}
+Đảm bảo bản tóm tắt mới không được hỗ trợ hoàn toàn bởi bài báo, và không thay đổi bất kỳ phần nào khác trong bản tóm tắt ngoài những phần liên quan đến sự thay đổi.
+
+Bạn chỉ nên trả lời theo định dạng mô tả bên dưới. Không trả về bất cứ điều gì khác. BẮT ĐẦU PHẢN HỒI CỦA BẠN VỚI '{{'
+
+Trả kết quả dưới dạng từ điển Python với các khóa sau:
+{format}
+Thay thế bất kỳ dấu xuống dòng nào trong các giá trị bằng '\n' để từ điển có thể được phân tích bằng eval().
+Bọc mỗi chuỗi bằng dấu nháy kép ("), thay thế bất kỳ dấu nháy kép nào bên trong chuỗi bằng dấu nháy đơn (').
+
+Bài báo:
+{document}
+
+Bản tóm tắt:
+{summary}
